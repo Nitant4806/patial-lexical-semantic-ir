@@ -1,0 +1,184 @@
+
+==============================================================================
+1. DATA PROVENANCE
+==============================================================================
+Paper: Campo et al., 'Real-time Spatial Retrieval Augmented Generation
+        for Urban Environments', ACM TIST (2026), DOI 10.1145/3831675
+Official artifacts (linked from the paper):
+  - Zenodo record 20889037 (reference 12): primary retrieval data + questions + ground truth
+  - GitHub dncampo/real-time-spatial-rag-for-smart-cities (footnote 15)
+  - Full 1,088-POI file: data/raw/full/poi_1088.json (verified superset of the Zenodo subsets)
+Checksums: data/raw/PROVENANCE.sha256
+
+==============================================================================
+2. POI SUBSETS
+==============================================================================
+
+poi_10: 10 records
+  fields: ['poi_id', 'title', 'description', 'relevance', 'lat', 'lon', 'price', 'capacity', 'occupancy', 'source', 'text']
+  relevance distribution: {1: 10}
+  lon range: -3.730761 .. -3.688204
+  lat range: 40.402122 .. 40.463316
+  example: {"poi_id": "urn:ngsi-ld:PoI:170", "title": "Restaurante StreetXO", "description": "Restaurante innovador en el barrio de Salamanca, famoso por su cocina fusión asiática y creativa del chef David Chang.", "relevance": 1, "lat": 40.41667, "lon": -3.703875, "price": "60-80€", "capacity": 578, "occupancy": 523, "source": "zenodo_poi_10", "text": "Restaurante StreetXO. Restaurante innovador en el barrio de Salamanca, famo
+
+poi_100: 100 records
+  fields: ['poi_id', 'title', 'description', 'relevance', 'lat', 'lon', 'price', 'capacity', 'occupancy', 'source', 'text']
+  relevance distribution: {1: 30, 2: 70}
+  lon range: -3.762783 .. -3.682319
+  lat range: 40.354918 .. 40.480139
+  example: {"poi_id": "urn:ngsi-ld:PoI:170", "title": "Restaurante StreetXO", "description": "Restaurante innovador en el barrio de Salamanca, famoso por su cocina fusión asiática y creativa del chef David Chang.", "relevance": 1, "lat": 40.41667, "lon": -3.703875, "price": "60-80€", "capacity": 578, "occupancy": 523, "source": "zenodo_poi_100", "text": "Restaurante StreetXO. Restaurante innovador en el barrio de Salamanca, fam
+
+poi_650: 650 records
+  fields: ['poi_id', 'title', 'description', 'relevance', 'lat', 'lon', 'price', 'capacity', 'occupancy', 'source', 'text']
+  relevance distribution: {1: 30, 2: 110, 3: 286, 4: 224}
+  lon range: -3.762783 .. -3.647195
+  lat range: 40.354918 .. 40.480139
+  example: {"poi_id": "urn:ngsi-ld:PoI:170", "title": "Restaurante StreetXO", "description": "Restaurante innovador en el barrio de Salamanca, famoso por su cocina fusión asiática y creativa del chef David Chang.", "relevance": 1, "lat": 40.41667, "lon": -3.703875, "price": "60-80€", "capacity": 578, "occupancy": 523, "source": "zenodo_poi_650", "text": "Restaurante StreetXO. Restaurante innovador en el barrio de Salamanca, fam
+
+==============================================================================
+3. SUBSET RELATIONSHIPS
+==============================================================================
+10 subset of 100:  True
+100 subset of 650: True
+650 subset of 1088: True
+1088 collection size: 1088
+
+==============================================================================
+4. QUESTIONS
+==============================================================================
+Q001  [paraphrase_intent]  Could you please recommend the most interesting landmarks or places in Madrid to me?
+Q002  [category_keyword]  Please, show me a list of the top 5 most relevant sites in Madrid
+Q003  [category_keyword]  Please, inform me of all the places I can visit in Madrid today that have a cost between 10€ and 20€
+Q004  [category_keyword]  Please, show me some landmarks that are free of charge
+Q005  [category_keyword]  Please, list some places that are related to sports
+Q006  [named_entity]  Do you know the Museo del Prado
+Q007  [named_entity]  Could you please let me know if the Museo del Prado is free of charge to enter?
+Q008  [named_entity]  Please tell me if the Museo del Prado is currently crowded?
+Q009  [category_keyword]  Could you please show me places with an occupancy of less than 50 people and a relevance of 1?
+Q010  [category_keyword]  Could you please show me places that have an occupancy of not less than 50 people and a relevance that is not 1?
+Q011  [category_keyword]  Could you please show me places with an occupancy of less than 50 people or a relevance of 1?
+Q012  [category_keyword]  Could you please show me places that are occupied by not fewer than 50 people or have a relevance not equal to 1?
+
+Category counts: {'paraphrase_intent': 1, 'category_keyword': 8, 'named_entity': 3}
+NOTE: the released 12 tourism questions contain no explicit 'within X km /
+      near me' phrasing, so the spatial_phrase category is N/A for the main set.
+
+==============================================================================
+5. GROUND TRUTH REPRESENTATION
+==============================================================================
+Example file: poi_650_Q003_ground_truth.json
+{
+  "question": "Please, inform me of all the places I can visit in Madrid today that have a cost between 10€ and 20€",
+  "dataset_size": 650,
+  "answer_count": 7
+}
+answer_ids (first 3): ['urn:ngsi-ld:PoI:381', 'urn:ngsi-ld:PoI:458', 'urn:ngsi-ld:PoI:5']
+Representation: binary relevant-ID list, NOT graded and NOT TREC qrels.
+Converter output: (query_id, poi_id, relevance=1) in data/processed/qrels_*.tsv
+
+==============================================================================
+6. OFFICIAL VS ATTRIBUTE-RECOMPUTED LABELS
+==============================================================================
+
+poi_10:
+  Q001: official= 10 derived=  10 exact_match=True  (whole region)
+  Q002: official= 10 derived=  10 exact_match=True  (all relevance-1 POIs)
+  Q003: official=  1 derived=   1 exact_match=True  (attribute-recomputed)
+  Q004: official=  8 derived=   8 exact_match=True  (attribute-recomputed)
+  Q005: official=  0 derived=None exact_match=n/a   (official hand labels only)
+  Q006: official=  0 derived=None exact_match=n/a   (official hand labels only)
+  Q007: official=  0 derived=None exact_match=n/a   (official hand labels only)
+  Q008: official=  0 derived=None exact_match=n/a   (official hand labels only)
+  Q009: official=  0 derived=   0 exact_match=True  (attribute-recomputed)
+  Q010: official=  0 derived=   0 exact_match=True  (attribute-recomputed)
+  Q011: official= 10 derived=  10 exact_match=True  (attribute-recomputed)
+  Q012: official= 10 derived=  10 exact_match=True  (attribute-recomputed)
+
+poi_100:
+  Q001: official=100 derived= 100 exact_match=True  (whole region)
+  Q002: official= 30 derived=  30 exact_match=True  (all relevance-1 POIs)
+  Q003: official=  5 derived=   5 exact_match=True  (attribute-recomputed)
+  Q004: official= 90 derived=  90 exact_match=True  (attribute-recomputed)
+  Q005: official=  2 derived=None exact_match=n/a   (official hand labels only)
+  Q006: official=  1 derived=None exact_match=n/a   (official hand labels only)
+  Q007: official=  1 derived=None exact_match=n/a   (official hand labels only)
+  Q008: official=  1 derived=None exact_match=n/a   (official hand labels only)
+  Q009: official=  3 derived=   3 exact_match=True  (attribute-recomputed)
+  Q010: official= 65 derived=  65 exact_match=True  (attribute-recomputed)
+  Q011: official= 35 derived=  35 exact_match=True  (attribute-recomputed)
+  Q012: official= 97 derived=  97 exact_match=True  (attribute-recomputed)
+
+poi_650:
+  Q001: official=650 derived= 650 exact_match=True  (whole region)
+  Q002: official= 30 derived=  30 exact_match=True  (all relevance-1 POIs)
+  Q003: official=  7 derived=   7 exact_match=True  (attribute-recomputed)
+  Q004: official=599 derived= 599 exact_match=True  (attribute-recomputed)
+  Q005: official=  7 derived=None exact_match=n/a   (official hand labels only)
+  Q006: official=  1 derived=None exact_match=n/a   (official hand labels only)
+  Q007: official=  1 derived=None exact_match=n/a   (official hand labels only)
+  Q008: official=  1 derived=None exact_match=n/a   (official hand labels only)
+  Q009: official=  3 derived=   3 exact_match=True  (attribute-recomputed)
+  Q010: official=545 derived= 545 exact_match=True  (attribute-recomputed)
+  Q011: official=105 derived= 105 exact_match=True  (attribute-recomputed)
+  Q012: official=647 derived= 647 exact_match=True  (attribute-recomputed)
+
+==============================================================================
+7. FULL 1,088 COLLECTION (OPTIONAL RUN)
+==============================================================================
+Derived qrels counts: {'Q001': 1088, 'Q002': 34, 'Q003': 8, 'Q004': 1019, 'Q005': 7, 'Q006': 1, 'Q007': 1, 'Q008': 1, 'Q009': 3, 'Q010': 920, 'Q011': 168, 'Q012': 1085}
+Q005 uses the official 7 curated sports ids (lower bound for 1088).
+Q006-Q008 use the official Museo del Prado id.
+
+==============================================================================
+8. QUERY LOCATION
+==============================================================================
+{
+  "lat": 40.41674397766721,
+  "lon": -3.703851699829102,
+  "radius_km": 10.0,
+  "default_radius_km": 3.0,
+  "paper_bbox": [
+    -3.776206970214844,
+    40.3655118698086,
+    -3.63149642944336,
+    40.46797608552582
+  ],
+  "note": "The released data has no per-query user location. The paper uses one fixed bounding box; we use its centre and a 10 km radius for the main runs so that the whole box is covered (max corner distance ~8.35 km)."
+}
+
+==============================================================================
+9. PROCESSED FILES
+==============================================================================
+  data\processed\dataset_summary.json  (13321 bytes)
+  data\processed\eval_query_locations.json  (19519 bytes)
+  data\processed\label_cache.jsonl  (378398 bytes)
+  data\processed\pois_10.jsonl  (5111 bytes)
+  data\processed\pois_100.jsonl  (52899 bytes)
+  data\processed\pois_1088.jsonl  (534889 bytes)
+  data\processed\pois_650.jsonl  (322787 bytes)
+  data\processed\qrels.tsv  (299953 bytes)
+  data\processed\qrels_10.tsv  (1394 bytes)
+  data\processed\qrels_100.tsv  (12064 bytes)
+  data\processed\qrels_1088.tsv  (121314 bytes)
+  data\processed\qrels_650.tsv  (72797 bytes)
+  data\processed\qrels_all.tsv  (98452 bytes)
+  data\processed\qrels_eval_10.tsv  (5751 bytes)
+  data\processed\qrels_eval_100.tsv  (55739 bytes)
+  data\processed\qrels_eval_1088.tsv  (475639 bytes)
+  data\processed\qrels_eval_650.tsv  (299953 bytes)
+  data\processed\qrels_full_1088_notes.json  (449 bytes)
+  data\processed\queries.jsonl  (2647 bytes)
+  data\processed\query_locations.json  (456 bytes)
+  data\processed\spotcheck_sample.csv  (24001 bytes)
+
+==============================================================================
+10. ASSUMPTIONS (see README)
+==============================================================================
+1. The released ground truth is binary; we convert answer_ids to relevance=1.
+2. Q001 ground truth = every POI in the region; Q002 = every relevance-1 POI.
+3. Q003/Q004/Q009-Q012 are recomputed from attributes and match the official
+   labels exactly for the 650 collection (see section 6).
+4. Q005/Q006-Q008 use the official hand labels (no attribute rule is exact).
+5. The data has no per-query user location; we use the paper's fixed bbox centre
+   (-3.703852, 40.416744) and a 10 km main radius (default 3 km; ablation 1/3/5/10).
+6. The 1,088 run uses derived labels; Q005 is a lower bound and is documented.

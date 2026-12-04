@@ -1,0 +1,9 @@
+{
+  "question": "Please, list some places that are related to sports",
+  "dataset_size": 100,
+  "answer_count": 2,
+  "answer_ids": [
+    "urn:ngsi-ld:PoI:722",
+    "urn:ngsi-ld:PoI:176"
+  ]
+}

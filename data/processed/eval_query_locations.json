@@ -1,0 +1,882 @@
+[
+  {
+    "query_id": "P_Q001_en",
+    "base_id": "P_Q001",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q001_es",
+    "base_id": "P_Q001",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q002_en",
+    "base_id": "P_Q002",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q002_es",
+    "base_id": "P_Q002",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q003_en",
+    "base_id": "P_Q003",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q003_es",
+    "base_id": "P_Q003",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q004_en",
+    "base_id": "P_Q004",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q004_es",
+    "base_id": "P_Q004",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q005_en",
+    "base_id": "P_Q005",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q005_es",
+    "base_id": "P_Q005",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q006_en",
+    "base_id": "P_Q006",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q006_es",
+    "base_id": "P_Q006",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q007_en",
+    "base_id": "P_Q007",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q007_es",
+    "base_id": "P_Q007",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q008_en",
+    "base_id": "P_Q008",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q008_es",
+    "base_id": "P_Q008",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q009_en",
+    "base_id": "P_Q009",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q009_es",
+    "base_id": "P_Q009",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q010_en",
+    "base_id": "P_Q010",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q010_es",
+    "base_id": "P_Q010",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q011_en",
+    "base_id": "P_Q011",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q011_es",
+    "base_id": "P_Q011",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q012_en",
+    "base_id": "P_Q012",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "P_Q012_es",
+    "base_id": "P_Q012",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_EX01_en",
+    "base_id": "X_EX01",
+    "lat": 40.41378,
+    "lon": -3.692127,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:5"
+  },
+  {
+    "query_id": "X_EX01_es",
+    "base_id": "X_EX01",
+    "lat": 40.41378,
+    "lon": -3.692127,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:5"
+  },
+  {
+    "query_id": "X_EX02_en",
+    "base_id": "X_EX02",
+    "lat": 40.408665,
+    "lon": -3.694159,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:458"
+  },
+  {
+    "query_id": "X_EX02_es",
+    "base_id": "X_EX02",
+    "lat": 40.408665,
+    "lon": -3.694159,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:458"
+  },
+  {
+    "query_id": "X_EX03_en",
+    "base_id": "X_EX03",
+    "lat": 40.41526,
+    "lon": -3.6834,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:537"
+  },
+  {
+    "query_id": "X_EX03_es",
+    "base_id": "X_EX03",
+    "lat": 40.41526,
+    "lon": -3.6834,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:537"
+  },
+  {
+    "query_id": "X_EX04_en",
+    "base_id": "X_EX04",
+    "lat": 40.41798,
+    "lon": -3.714312,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:812"
+  },
+  {
+    "query_id": "X_EX04_es",
+    "base_id": "X_EX04",
+    "lat": 40.41798,
+    "lon": -3.714312,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:812"
+  },
+  {
+    "query_id": "X_EX05_en",
+    "base_id": "X_EX05",
+    "lat": 40.415364,
+    "lon": -3.707398,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:768"
+  },
+  {
+    "query_id": "X_EX05_es",
+    "base_id": "X_EX05",
+    "lat": 40.415364,
+    "lon": -3.707398,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:768"
+  },
+  {
+    "query_id": "X_EX06_en",
+    "base_id": "X_EX06",
+    "lat": 40.416947,
+    "lon": -3.703834,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:92"
+  },
+  {
+    "query_id": "X_EX06_es",
+    "base_id": "X_EX06",
+    "lat": 40.416947,
+    "lon": -3.703834,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:92"
+  },
+  {
+    "query_id": "X_EX07_en",
+    "base_id": "X_EX07",
+    "lat": 40.453055,
+    "lon": -3.714644,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:722"
+  },
+  {
+    "query_id": "X_EX07_es",
+    "base_id": "X_EX07",
+    "lat": 40.453055,
+    "lon": -3.714644,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:722"
+  },
+  {
+    "query_id": "X_EX08_en",
+    "base_id": "X_EX08",
+    "lat": 40.415363,
+    "lon": -3.708662,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:918"
+  },
+  {
+    "query_id": "X_EX08_es",
+    "base_id": "X_EX08",
+    "lat": 40.415363,
+    "lon": -3.708662,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:918"
+  },
+  {
+    "query_id": "X_EX09_en",
+    "base_id": "X_EX09",
+    "lat": 40.424211,
+    "lon": -3.692079,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:476"
+  },
+  {
+    "query_id": "X_EX09_es",
+    "base_id": "X_EX09",
+    "lat": 40.424211,
+    "lon": -3.692079,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:476"
+  },
+  {
+    "query_id": "X_EX10_en",
+    "base_id": "X_EX10",
+    "lat": 40.416873,
+    "lon": -3.69425,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:500"
+  },
+  {
+    "query_id": "X_EX10_es",
+    "base_id": "X_EX10",
+    "lat": 40.416873,
+    "lon": -3.69425,
+    "radius_km": 10.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:500"
+  },
+  {
+    "query_id": "X_CA01_en",
+    "base_id": "X_CA01",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA01_es",
+    "base_id": "X_CA01",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA02_en",
+    "base_id": "X_CA02",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA02_es",
+    "base_id": "X_CA02",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA03_en",
+    "base_id": "X_CA03",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA03_es",
+    "base_id": "X_CA03",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA04_en",
+    "base_id": "X_CA04",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA04_es",
+    "base_id": "X_CA04",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA05_en",
+    "base_id": "X_CA05",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA05_es",
+    "base_id": "X_CA05",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA06_en",
+    "base_id": "X_CA06",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA06_es",
+    "base_id": "X_CA06",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA07_en",
+    "base_id": "X_CA07",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA07_es",
+    "base_id": "X_CA07",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA08_en",
+    "base_id": "X_CA08",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA08_es",
+    "base_id": "X_CA08",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA09_en",
+    "base_id": "X_CA09",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA09_es",
+    "base_id": "X_CA09",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA10_en",
+    "base_id": "X_CA10",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_CA10_es",
+    "base_id": "X_CA10",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA01_en",
+    "base_id": "X_PA01",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA01_es",
+    "base_id": "X_PA01",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA02_en",
+    "base_id": "X_PA02",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA02_es",
+    "base_id": "X_PA02",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA03_en",
+    "base_id": "X_PA03",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA03_es",
+    "base_id": "X_PA03",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA04_en",
+    "base_id": "X_PA04",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA04_es",
+    "base_id": "X_PA04",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA05_en",
+    "base_id": "X_PA05",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA05_es",
+    "base_id": "X_PA05",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA06_en",
+    "base_id": "X_PA06",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_PA06_es",
+    "base_id": "X_PA06",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT01_en",
+    "base_id": "X_AT01",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT01_es",
+    "base_id": "X_AT01",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT02_en",
+    "base_id": "X_AT02",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT02_es",
+    "base_id": "X_AT02",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT03_en",
+    "base_id": "X_AT03",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT03_es",
+    "base_id": "X_AT03",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT04_en",
+    "base_id": "X_AT04",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT04_es",
+    "base_id": "X_AT04",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT05_en",
+    "base_id": "X_AT05",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT05_es",
+    "base_id": "X_AT05",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT06_en",
+    "base_id": "X_AT06",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT06_es",
+    "base_id": "X_AT06",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT07_en",
+    "base_id": "X_AT07",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_AT07_es",
+    "base_id": "X_AT07",
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "location_source": "paper_bbox_centre"
+  },
+  {
+    "query_id": "X_SP01_en",
+    "base_id": "X_SP01",
+    "lat": 40.41378,
+    "lon": -3.692127,
+    "radius_km": 1.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:5"
+  },
+  {
+    "query_id": "X_SP01_es",
+    "base_id": "X_SP01",
+    "lat": 40.41378,
+    "lon": -3.692127,
+    "radius_km": 1.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:5"
+  },
+  {
+    "query_id": "X_SP02_en",
+    "base_id": "X_SP02",
+    "lat": 40.41378,
+    "lon": -3.692127,
+    "radius_km": 3.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:5"
+  },
+  {
+    "query_id": "X_SP02_es",
+    "base_id": "X_SP02",
+    "lat": 40.41378,
+    "lon": -3.692127,
+    "radius_km": 3.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:5"
+  },
+  {
+    "query_id": "X_SP03_en",
+    "base_id": "X_SP03",
+    "lat": 40.415364,
+    "lon": -3.707398,
+    "radius_km": 1.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:768"
+  },
+  {
+    "query_id": "X_SP03_es",
+    "base_id": "X_SP03",
+    "lat": 40.415364,
+    "lon": -3.707398,
+    "radius_km": 1.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:768"
+  },
+  {
+    "query_id": "X_SP04_en",
+    "base_id": "X_SP04",
+    "lat": 40.415364,
+    "lon": -3.707398,
+    "radius_km": 3.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:768"
+  },
+  {
+    "query_id": "X_SP04_es",
+    "base_id": "X_SP04",
+    "lat": 40.415364,
+    "lon": -3.707398,
+    "radius_km": 3.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:768"
+  },
+  {
+    "query_id": "X_SP05_en",
+    "base_id": "X_SP05",
+    "lat": 40.41526,
+    "lon": -3.6834,
+    "radius_km": 1.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:537"
+  },
+  {
+    "query_id": "X_SP05_es",
+    "base_id": "X_SP05",
+    "lat": 40.41526,
+    "lon": -3.6834,
+    "radius_km": 1.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:537"
+  },
+  {
+    "query_id": "X_SP06_en",
+    "base_id": "X_SP06",
+    "lat": 40.41526,
+    "lon": -3.6834,
+    "radius_km": 3.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:537"
+  },
+  {
+    "query_id": "X_SP06_es",
+    "base_id": "X_SP06",
+    "lat": 40.41526,
+    "lon": -3.6834,
+    "radius_km": 3.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:537"
+  },
+  {
+    "query_id": "X_SP07_en",
+    "base_id": "X_SP07",
+    "lat": 40.416947,
+    "lon": -3.703834,
+    "radius_km": 1.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:92"
+  },
+  {
+    "query_id": "X_SP07_es",
+    "base_id": "X_SP07",
+    "lat": 40.416947,
+    "lon": -3.703834,
+    "radius_km": 1.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:92"
+  },
+  {
+    "query_id": "X_SP08_en",
+    "base_id": "X_SP08",
+    "lat": 40.416947,
+    "lon": -3.703834,
+    "radius_km": 3.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:92"
+  },
+  {
+    "query_id": "X_SP08_es",
+    "base_id": "X_SP08",
+    "lat": 40.416947,
+    "lon": -3.703834,
+    "radius_km": 3.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:92"
+  },
+  {
+    "query_id": "X_SP09_en",
+    "base_id": "X_SP09",
+    "lat": 40.453055,
+    "lon": -3.714644,
+    "radius_km": 1.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:722"
+  },
+  {
+    "query_id": "X_SP09_es",
+    "base_id": "X_SP09",
+    "lat": 40.453055,
+    "lon": -3.714644,
+    "radius_km": 1.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:722"
+  },
+  {
+    "query_id": "X_SP10_en",
+    "base_id": "X_SP10",
+    "lat": 40.453055,
+    "lon": -3.714644,
+    "radius_km": 3.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:722"
+  },
+  {
+    "query_id": "X_SP10_es",
+    "base_id": "X_SP10",
+    "lat": 40.453055,
+    "lon": -3.714644,
+    "radius_km": 3.0,
+    "location_source": "anchor:urn:ngsi-ld:PoI:722"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dense_backend": "sentence_transformers::sentence-transformers/all-MiniLM-L6-v2",
+  "allow_fallback": false,
+  "fallback_used": false,
+  "multilingual_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "adjudicator": "independent_lexicon_v2",
+  "llm_assisted": false,
+  "circular_dense_used": false,
+  "random_seed": 42
+}

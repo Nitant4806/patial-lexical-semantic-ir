@@ -1,0 +1,62 @@
+[
+  {
+    "QN": "Q001",
+    "question": "Could you please recommend the most interesting landmarks or places in Madrid to me?",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q002",
+    "question": "Please, show me a list of the top 5 most relevant sites in Madrid",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q003",
+    "question": "Please, inform me of all the places I can visit in Madrid today that have a cost between 10€ and 20€",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q004",
+    "question": "Please, show me some landmarks that are free of charge",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q005",
+    "question": "Please, list some places that are related to sports",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q006",
+    "question": "Do you know the Museo del Prado",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q007",
+    "question": "Could you please let me know if the Museo del Prado is free of charge to enter?",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q008",
+    "question": "Please tell me if the Museo del Prado is currently crowded?",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q009",
+    "question": "Could you please show me places with an occupancy of less than 50 people and a relevance of 1?",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q010",
+    "question": "Could you please show me places that have an occupancy of not less than 50 people and a relevance that is not 1?",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q011",
+    "question": "Could you please show me places with an occupancy of less than 50 people or a relevance of 1?",
+    "dataset_required": "poi"
+  },
+  {
+    "QN": "Q012",
+    "question": "Could you please show me places that are occupied by not fewer than 50 people or have a relevance not equal to 1?",
+    "dataset_required": "poi"
+  }
+]

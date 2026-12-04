@@ -1,0 +1,14 @@
+{
+  "question": "Please, inform me of all the places I can visit in Madrid today that have a cost between 10€ and 20€",
+  "dataset_size": 650,
+  "answer_count": 7,
+  "answer_ids": [
+    "urn:ngsi-ld:PoI:381",
+    "urn:ngsi-ld:PoI:458",
+    "urn:ngsi-ld:PoI:5",
+    "urn:ngsi-ld:PoI:500",
+    "urn:ngsi-ld:PoI:812",
+    "urn:ngsi-ld:PoI:253",
+    "urn:ngsi-ld:PoI:386"
+  ]
+}

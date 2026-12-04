@@ -1,0 +1,1839 @@
+{
+  "subset": "650",
+  "provenance": {
+    "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "dense_backend": "sentence_transformers::sentence-transformers/all-MiniLM-L6-v2",
+    "allow_fallback": false,
+    "fallback_used": false,
+    "multilingual_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "adjudicator": "independent_lexicon_v2",
+    "llm_assisted": false,
+    "circular_dense_used": false,
+    "random_seed": 42
+  },
+  "wins_E6_over_E4": [
+    {
+      "query_id": "X_PA01_es",
+      "lang": "es",
+      "category": "paraphrase_intent",
+      "text": "¿Dónde puedo ver arte famoso en Madrid?",
+      "ndcg_E4": 0.2835149363066189,
+      "ndcg_E5": 0.6214011939609386,
+      "ndcg_E6": 0.727329844310522,
+      "diff_ndcg": 0.44381490800390305,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:600",
+          "title": "Calle Gran Vía",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:238",
+          "title": "Espacio Cultural Caja Madrid",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:253",
+          "title": "Acuario de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:798",
+          "title": "Mirador del Puente de Segovia",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:203",
+          "title": "Danza Madrid",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:232",
+          "title": "Templo de Debod",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:759",
+          "title": "Centro de Arte Reina Sofía",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:426",
+          "title": "Biblioteca del Museo del Prado",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:443",
+          "title": "Galería de Arte Contemporáneo",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:311",
+          "title": "Casa de la Moneda",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:443",
+          "title": "Galería de Arte Contemporáneo",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:759",
+          "title": "Centro de Arte Reina Sofía",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1075",
+          "title": "Galería de Arte Fino",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:238",
+          "title": "Espacio Cultural Caja Madrid",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:210",
+          "title": "Teatro del Arte",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "query_id": "X_PA03_es",
+      "lang": "es",
+      "category": "paraphrase_intent",
+      "text": "¿Dónde puedo comer comida tradicional española?",
+      "ndcg_E4": 0.13305201013572898,
+      "ndcg_E5": 0.7600791051976192,
+      "ndcg_E6": 0.5559026721867443,
+      "diff_ndcg": 0.4228506620510153,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:798",
+          "title": "Mirador del Puente de Segovia",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:917",
+          "title": "Mirador del Parque de las Siete Tetas",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:387",
+          "title": "Sede del Instituto Cervantes",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:870",
+          "title": "Atocha",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1083",
+          "title": "Puente de Segovia",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1005",
+          "title": "Restaurante La Tasca",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:187",
+          "title": "Tasca el Abasto",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:317",
+          "title": "Siboney",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1064",
+          "title": "Restaurante La Posada",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1009",
+          "title": "Restaurante El Palacete",
+          "grade": 2
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:387",
+          "title": "Sede del Instituto Cervantes",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:958",
+          "title": "Sede de la Real Academia Española",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:745",
+          "title": "Restaurante El Calderón",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:341",
+          "title": "Restaurante La Tasquita de Enfrente",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:229",
+          "title": "Restaurante El Jueves",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "X_PA02_es",
+      "lang": "es",
+      "category": "paraphrase_intent",
+      "text": "Quiero relajarme al aire libre en Madrid.",
+      "ndcg_E4": 0.2684550357175426,
+      "ndcg_E5": 0.9052116356304493,
+      "ndcg_E6": 0.5637884576902256,
+      "diff_ndcg": 0.295333421972683,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:375",
+          "title": "Librería Cervantes",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:742",
+          "title": "Librería MadriD",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:93",
+          "title": "Rastro de Madrid",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:101",
+          "title": "Gimnasio al Aire Libre",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:350",
+          "title": "Librería El Oso y el Madroño",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:101",
+          "title": "Gimnasio al Aire Libre",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:93",
+          "title": "Rastro de Madrid",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:327",
+          "title": "Parque de las Cruces",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:454",
+          "title": "Librería La Terraza",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:534",
+          "title": "Jardín de la Rosaleda",
+          "grade": 2
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:101",
+          "title": "Gimnasio al Aire Libre",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:93",
+          "title": "Rastro de Madrid",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:293",
+          "title": "Parque Enrique Tierno Galván",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:555",
+          "title": "Jardín del Parque de las Avenidas",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:454",
+          "title": "Librería La Terraza",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "X_PA05_es",
+      "lang": "es",
+      "category": "paraphrase_intent",
+      "text": "¿Dónde puedo ver un partido de fútbol en Madrid?",
+      "ndcg_E4": 0.43734888382569426,
+      "ndcg_E5": 0.4776237035032179,
+      "ndcg_E6": 0.7039180890341347,
+      "diff_ndcg": 0.2665692052084404,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:423",
+          "title": "Sede de la Comunidad de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:176",
+          "title": "Santiago Bernabéu",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:114",
+          "title": "Bar La Botillería",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:253",
+          "title": "Acuario de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:422",
+          "title": "El Retiro",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:232",
+          "title": "Templo de Debod",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:176",
+          "title": "Santiago Bernabéu",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:311",
+          "title": "Casa de la Moneda",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:677",
+          "title": "Gran Vía",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:250",
+          "title": "Estadio Vicente Calderón",
+          "grade": 2
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:176",
+          "title": "Santiago Bernabéu",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:423",
+          "title": "Sede de la Comunidad de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:250",
+          "title": "Estadio Vicente Calderón",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:710",
+          "title": "Liceo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:122",
+          "title": "Sede del Ayuntamiento de Madrid",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "P_Q004_en",
+      "lang": "en",
+      "category": "category_keyword",
+      "text": "Please, show me some landmarks that are free of charge",
+      "ndcg_E4": 0.7799082337019199,
+      "ndcg_E5": 1.0,
+      "ndcg_E6": 1.0,
+      "diff_ndcg": 0.22009176629808014,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:286",
+          "title": "Andén 0",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:462",
+          "title": "Puerta de Alcalá",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:721",
+          "title": "Mirador de la Plaza de la Cibeles",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:360",
+          "title": "Skyline Rooftop Bar",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:345",
+          "title": "Mirador del Palacio de Cibeles",
+          "grade": 1
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:0",
+          "title": "Pastelería Celia",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1",
+          "title": "Dama de Baza",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:10",
+          "title": "Madrilana",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1000",
+          "title": "Bar La Cava Baja",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1001",
+          "title": "Restaurante La Casa de la Risa",
+          "grade": 1
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1048",
+          "title": "San Juan de la Cruz",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1011",
+          "title": "Casa de la Panadería",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:103",
+          "title": "Azotea del Hotel Santo Domingo",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1065",
+          "title": "Centro Cultural La Casa Encendida",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1003",
+          "title": "Avenida del Río",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "query_id": "X_AT06_en",
+      "lang": "en",
+      "category": "attribute_filter",
+      "text": "Show me places with relevance level 2.",
+      "ndcg_E4": 0.13886244387355454,
+      "ndcg_E5": 0.0,
+      "ndcg_E6": 0.3436966913921454,
+      "diff_ndcg": 0.2048342475185909,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:34",
+          "title": "Bulevar de la Avenida de América",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:647",
+          "title": "Universidad de Ciencias Aplicadas",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:830",
+          "title": "Librería El Club del Libro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:552",
+          "title": "Sala de Exposiciones Conde Duque",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:292",
+          "title": "Parque de Entrevías",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:0",
+          "title": "Pastelería Celia",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1",
+          "title": "Dama de Baza",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:10",
+          "title": "Madrilana",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1000",
+          "title": "Bar La Cava Baja",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1001",
+          "title": "Restaurante La Casa de la Risa",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1048",
+          "title": "San Juan de la Cruz",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1028",
+          "title": "Instituto de Educación Secundaria (IES) Juan de la Cierva",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1021",
+          "title": "Instituto de Educación Secundaria (IES) Ramiro de Maeztu",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1068",
+          "title": "Centro Cultural Conde Duque",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1022",
+          "title": "Instituto de Estudios Sociales",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "X_AT06_es",
+      "lang": "es",
+      "category": "attribute_filter",
+      "text": "Muéstrame lugares con nivel de relevancia 2.",
+      "ndcg_E4": 0.0,
+      "ndcg_E5": 0.7538142945344393,
+      "ndcg_E6": 0.1610425878239398,
+      "diff_ndcg": 0.1610425878239398,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:537",
+          "title": "Parque del Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:202",
+          "title": "Bar La Cava del Sur",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1065",
+          "title": "Centro Cultural La Casa Encendida",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1074",
+          "title": "Bar La Pepa",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:184",
+          "title": "Bar La Retama",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:122",
+          "title": "Sede del Ayuntamiento de Madrid",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:180",
+          "title": "Sede del Congreso de los Diputados",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:958",
+          "title": "Sede de la Real Academia Española",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:305",
+          "title": "Hostal Persal",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:181",
+          "title": "Gran Vía Theater",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:537",
+          "title": "Parque del Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1074",
+          "title": "Bar La Pepa",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1013",
+          "title": "Bar El Escondite",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:122",
+          "title": "Sede del Ayuntamiento de Madrid",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:202",
+          "title": "Bar La Cava del Sur",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "X_PA03_en",
+      "lang": "en",
+      "category": "paraphrase_intent",
+      "text": "Where can I eat traditional Spanish food?",
+      "ndcg_E4": 0.4458567890377042,
+      "ndcg_E5": 0.21819512777734998,
+      "ndcg_E6": 0.605504765619221,
+      "diff_ndcg": 0.15964797658151675,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:901",
+          "title": "Restaurante Casa Lucio",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:125",
+          "title": "Dulce y Salado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:317",
+          "title": "Siboney",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:371",
+          "title": "Restaurante El Corral",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:280",
+          "title": "Instituto del Patrimonio Cultural de España",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:0",
+          "title": "Pastelería Celia",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1",
+          "title": "Dama de Baza",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:10",
+          "title": "Madrilana",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1000",
+          "title": "Bar La Cava Baja",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1001",
+          "title": "Restaurante La Casa de la Risa",
+          "grade": 2
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1001",
+          "title": "Restaurante La Casa de la Risa",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1005",
+          "title": "Restaurante La Tasca",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1000",
+          "title": "Bar La Cava Baja",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1007",
+          "title": "Restaurante La Taberna del Gato",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1027",
+          "title": "Restaurante El Espléndido",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "P_Q005_es",
+      "lang": "es",
+      "category": "category_keyword",
+      "text": "Por favor, enumera algunos lugares relacionados con el deporte.",
+      "ndcg_E4": 0.0,
+      "ndcg_E5": 0.13743816645714543,
+      "ndcg_E6": 0.10633668103022985,
+      "diff_ndcg": 0.10633668103022985,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:537",
+          "title": "Parque del Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1069",
+          "title": "Dulzainero",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:239",
+          "title": "Bulevar de la Avenida de los Reyes",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:183",
+          "title": "Avenida de la Libertad",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:159",
+          "title": "Mirador del Parque de Atenas",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:537",
+          "title": "Parque del Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:404",
+          "title": "Librería Verso",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:808",
+          "title": "Hipódromo de la Zarzuela",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:305",
+          "title": "Hostal Persal",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:227",
+          "title": "Museo del Ferrocarril",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:537",
+          "title": "Parque del Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:183",
+          "title": "Avenida de la Libertad",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:159",
+          "title": "Mirador del Parque de Atenas",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:152",
+          "title": "Parque de Breogán",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:808",
+          "title": "Hipódromo de la Zarzuela",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "query_id": "X_EX01_en",
+      "lang": "en",
+      "category": "named_entity",
+      "text": "Tell me about Museo del Prado.",
+      "ndcg_E4": 0.9197207891481876,
+      "ndcg_E5": 0.9197207891481876,
+      "ndcg_E6": 1.0,
+      "diff_ndcg": 0.08027921085181244,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:5",
+          "title": "Museo del Prado",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:929",
+          "title": "Jardín del Paseo del Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:426",
+          "title": "Biblioteca del Museo del Prado",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:285",
+          "title": "Biblioteca de Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1",
+          "title": "Dama de Baza",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:426",
+          "title": "Biblioteca del Museo del Prado",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:285",
+          "title": "Biblioteca de Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:5",
+          "title": "Museo del Prado",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:568",
+          "title": "Decorative Arts Museum",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:188",
+          "title": "El Jardín Botánico",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:426",
+          "title": "Biblioteca del Museo del Prado",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:5",
+          "title": "Museo del Prado",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:285",
+          "title": "Biblioteca de Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:929",
+          "title": "Jardín del Paseo del Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:568",
+          "title": "Decorative Arts Museum",
+          "grade": 0
+        }
+      ]
+    }
+  ],
+  "losses_E6_vs_E4": [
+    {
+      "query_id": "X_PA01_en",
+      "lang": "en",
+      "category": "paraphrase_intent",
+      "text": "Where can I see famous art in Madrid?",
+      "ndcg_E4": 0.8415908474314976,
+      "ndcg_E5": 0.0,
+      "ndcg_E6": 0.3686580539482399,
+      "diff_ndcg": -0.4729327934832577,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:443",
+          "title": "Galería de Arte Contemporáneo",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:210",
+          "title": "Teatro del Arte",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:759",
+          "title": "Centro de Arte Reina Sofía",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1084",
+          "title": "Gran Salón de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:245",
+          "title": "Museo de la Real Academia de Bellas Artes de San Fernando",
+          "grade": 2
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:423",
+          "title": "Sede de la Comunidad de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:354",
+          "title": "Héroes de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:39",
+          "title": "Teatro Circo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:399",
+          "title": "Teatro Universitario de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:710",
+          "title": "Liceo de Madrid",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:39",
+          "title": "Teatro Circo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:238",
+          "title": "Espacio Cultural Caja Madrid",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:354",
+          "title": "Héroes de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:399",
+          "title": "Teatro Universitario de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:386",
+          "title": "Museo de Cera de Madrid",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "query_id": "X_SP08_es",
+      "lang": "es",
+      "category": "spatial_phrase",
+      "text": "Muéstrame teatros a menos de 3 km de la Puerta del Sol.",
+      "ndcg_E4": 1.0,
+      "ndcg_E5": 0.0,
+      "ndcg_E6": 0.0,
+      "diff_ndcg": -1.0,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:167",
+          "title": "Teatro de los Apóstoles",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:262",
+          "title": "Teatro La Abadía",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:210",
+          "title": "Teatro del Arte",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:406",
+          "title": "Teatro Amaya",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:529",
+          "title": "Teatro La Latina",
+          "grade": 2
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:92",
+          "title": "Puerta del Sol",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:164",
+          "title": "Hostal El Pilar",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:637",
+          "title": "Hostal Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:481",
+          "title": "Puerta de Toledo",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:462",
+          "title": "Puerta de Alcalá",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:92",
+          "title": "Puerta del Sol",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:602",
+          "title": "Antón Martín",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:462",
+          "title": "Puerta de Alcalá",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:481",
+          "title": "Puerta de Toledo",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:396",
+          "title": "Restaurante La Plaza",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "X_SP08_en",
+      "lang": "en",
+      "category": "spatial_phrase",
+      "text": "Show me theaters within 3 km of Puerta del Sol.",
+      "ndcg_E4": 1.0,
+      "ndcg_E5": 0.0,
+      "ndcg_E6": 0.06362078819895171,
+      "diff_ndcg": -0.9363792118010483,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:167",
+          "title": "Teatro de los Apóstoles",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:130",
+          "title": "Teatro Circo Price",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:406",
+          "title": "Teatro Amaya",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:210",
+          "title": "Teatro del Arte",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:790",
+          "title": "Teatro de la Esfera",
+          "grade": 2
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:92",
+          "title": "Puerta del Sol",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:164",
+          "title": "Hostal El Pilar",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:637",
+          "title": "Hostal Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:481",
+          "title": "Puerta de Toledo",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:462",
+          "title": "Puerta de Alcalá",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:92",
+          "title": "Puerta del Sol",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:462",
+          "title": "Puerta de Alcalá",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:815",
+          "title": "El Sol",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:637",
+          "title": "Hostal Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:193",
+          "title": "Azotea del Hotel Hospes Puerta de Alcalá",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "X_PA05_en",
+      "lang": "en",
+      "category": "paraphrase_intent",
+      "text": "Where can I watch a football match in Madrid?",
+      "ndcg_E4": 0.8854598815714874,
+      "ndcg_E5": 0.0,
+      "ndcg_E6": 0.0,
+      "diff_ndcg": -0.8854598815714874,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:722",
+          "title": "Estadio Santiago Bernabéu",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:39",
+          "title": "Teatro Circo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:176",
+          "title": "Santiago Bernabéu",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:363",
+          "title": "Teatro de la Villa",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:250",
+          "title": "Estadio Vicente Calderón",
+          "grade": 2
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:423",
+          "title": "Sede de la Comunidad de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:354",
+          "title": "Héroes de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:39",
+          "title": "Teatro Circo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:399",
+          "title": "Teatro Universitario de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:710",
+          "title": "Liceo de Madrid",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:39",
+          "title": "Teatro Circo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:423",
+          "title": "Sede de la Comunidad de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:399",
+          "title": "Teatro Universitario de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:122",
+          "title": "Sede del Ayuntamiento de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:354",
+          "title": "Héroes de Madrid",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "X_CA07_en",
+      "lang": "en",
+      "category": "category_keyword",
+      "text": "Show me hospitals and clinics in Madrid.",
+      "ndcg_E4": 0.9202054614375518,
+      "ndcg_E5": 0.0,
+      "ndcg_E6": 0.17399493535254396,
+      "diff_ndcg": -0.7462105260850078,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:833",
+          "title": "Hospital de la Princesa",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:23",
+          "title": "Hospital Clínico San Carlos",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:805",
+          "title": "Hospital Universitario Gregorio Marañón",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:944",
+          "title": "Hospital Universitario de La Paz",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:489",
+          "title": "Hospital de Maudes",
+          "grade": 2
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:423",
+          "title": "Sede de la Comunidad de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:354",
+          "title": "Héroes de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:39",
+          "title": "Teatro Circo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:399",
+          "title": "Teatro Universitario de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:710",
+          "title": "Liceo de Madrid",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:710",
+          "title": "Liceo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1032",
+          "title": "Hotel Meliá Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:423",
+          "title": "Sede de la Comunidad de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:995",
+          "title": "Hotel Barceló Torre de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:489",
+          "title": "Hospital de Maudes",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "query_id": "X_SP06_en",
+      "lang": "en",
+      "category": "spatial_phrase",
+      "text": "Find museums within 3 km of Parque del Retiro.",
+      "ndcg_E4": 0.914856882358379,
+      "ndcg_E5": 0.0,
+      "ndcg_E6": 0.22009176629808017,
+      "diff_ndcg": -0.6947651160602989,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:286",
+          "title": "Andén 0",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:386",
+          "title": "Museo de Cera de Madrid",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:568",
+          "title": "Decorative Arts Museum",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1",
+          "title": "Dama de Baza",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:196",
+          "title": "Hotel Urban",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:121",
+          "title": "Kiosco del Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1063",
+          "title": "Distrito de Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:537",
+          "title": "Parque del Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:101",
+          "title": "Gimnasio al Aire Libre",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:66",
+          "title": "Palacio de Cristal",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1",
+          "title": "Dama de Baza",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:121",
+          "title": "Kiosco del Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:424",
+          "title": "Biblioteca Municipal Eugenio Trías",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:283",
+          "title": "Parque de la Fuente del Berro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:537",
+          "title": "Parque del Retiro",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "X_CA01_es",
+      "lang": "es",
+      "category": "category_keyword",
+      "text": "Muéstrame museos en Madrid.",
+      "ndcg_E4": 0.9667147927059906,
+      "ndcg_E5": 0.0,
+      "ndcg_E6": 0.2866947838378336,
+      "diff_ndcg": -0.6800200088681569,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:386",
+          "title": "Museo de Cera de Madrid",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:675",
+          "title": "Museo de Historia de Madrid",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:241",
+          "title": "Museo del Greco",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:196",
+          "title": "Hotel Urban",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:286",
+          "title": "Andén 0",
+          "grade": 1
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:196",
+          "title": "Hotel Urban",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:929",
+          "title": "Jardín del Paseo del Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:423",
+          "title": "Sede de la Comunidad de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:354",
+          "title": "Héroes de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:39",
+          "title": "Teatro Circo de Madrid",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:196",
+          "title": "Hotel Urban",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:39",
+          "title": "Teatro Circo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:386",
+          "title": "Museo de Cera de Madrid",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:675",
+          "title": "Museo de Historia de Madrid",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:122",
+          "title": "Sede del Ayuntamiento de Madrid",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "X_CA05_es",
+      "lang": "es",
+      "category": "category_keyword",
+      "text": "Muéstrame iglesias y catedrales en Madrid.",
+      "ndcg_E4": 0.77618726054832,
+      "ndcg_E5": 0.0,
+      "ndcg_E6": 0.11706259313796354,
+      "diff_ndcg": -0.6591246674103565,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:627",
+          "title": "Catedral de la Almudena",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:422",
+          "title": "El Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1034",
+          "title": "Iglesia de San Andrés",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:961",
+          "title": "Catedral de San Isidro",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1045",
+          "title": "Cine Verdi Madrid",
+          "grade": 0
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:423",
+          "title": "Sede de la Comunidad de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:354",
+          "title": "Héroes de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:39",
+          "title": "Teatro Circo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:399",
+          "title": "Teatro Universitario de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:710",
+          "title": "Liceo de Madrid",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:423",
+          "title": "Sede de la Comunidad de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:122",
+          "title": "Sede del Ayuntamiento de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:39",
+          "title": "Teatro Circo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:710",
+          "title": "Liceo de Madrid",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1034",
+          "title": "Iglesia de San Andrés",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "query_id": "X_SP02_es",
+      "lang": "es",
+      "category": "spatial_phrase",
+      "text": "Encuentra restaurantes a menos de 3 km del Museo del Prado.",
+      "ndcg_E4": 0.9266360779006401,
+      "ndcg_E5": 0.0,
+      "ndcg_E6": 0.31516255047698366,
+      "diff_ndcg": -0.6114735274236565,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1009",
+          "title": "Restaurante El Palacete",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1064",
+          "title": "Restaurante La Posada",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:436",
+          "title": "Restaurante El Club de la Hamburguesa",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1001",
+          "title": "Restaurante La Casa de la Risa",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:434",
+          "title": "Restaurante El Cuadrilátero",
+          "grade": 2
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:426",
+          "title": "Biblioteca del Museo del Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:851",
+          "title": "Museo Sorolla",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:285",
+          "title": "Biblioteca de Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:5",
+          "title": "Museo del Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:208",
+          "title": "Calle de Alcalá",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:5",
+          "title": "Museo del Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1009",
+          "title": "Restaurante El Palacete",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1001",
+          "title": "Restaurante La Casa de la Risa",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:426",
+          "title": "Biblioteca del Museo del Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:929",
+          "title": "Jardín del Paseo del Prado",
+          "grade": 0
+        }
+      ]
+    },
+    {
+      "query_id": "X_SP06_es",
+      "lang": "es",
+      "category": "spatial_phrase",
+      "text": "Encuentra museos a menos de 3 km del Parque del Retiro.",
+      "ndcg_E4": 0.9363792118010483,
+      "ndcg_E5": 0.06362078819895171,
+      "ndcg_E6": 0.33013764944712026,
+      "diff_ndcg": -0.6062415623539281,
+      "E4_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1",
+          "title": "Dama de Baza",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:651",
+          "title": "Dama de Elche",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:386",
+          "title": "Museo de Cera de Madrid",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:5",
+          "title": "Museo del Prado",
+          "grade": 2
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:162",
+          "title": "Museo Arqueológico Nacional",
+          "grade": 2
+        }
+      ],
+      "E5_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:121",
+          "title": "Kiosco del Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1063",
+          "title": "Distrito de Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:537",
+          "title": "Parque del Retiro",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:101",
+          "title": "Gimnasio al Aire Libre",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:66",
+          "title": "Palacio de Cristal",
+          "grade": 0
+        }
+      ],
+      "E6_top5": [
+        {
+          "poi_id": "urn:ngsi-ld:PoI:651",
+          "title": "Dama de Elche",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:929",
+          "title": "Jardín del Paseo del Prado",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:1",
+          "title": "Dama de Baza",
+          "grade": 1
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:851",
+          "title": "Museo Sorolla",
+          "grade": 0
+        },
+        {
+          "poi_id": "urn:ngsi-ld:PoI:121",
+          "title": "Kiosco del Retiro",
+          "grade": 0
+        }
+      ]
+    }
+  ]
+}

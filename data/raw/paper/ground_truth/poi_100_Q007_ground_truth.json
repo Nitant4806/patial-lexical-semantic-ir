@@ -1,0 +1,8 @@
+{
+  "question": "Could you please let me know if the Museo del Prado is free of charge to enter?",
+  "dataset_size": 100,
+  "answer_count": 1,
+  "answer_ids": [
+    "urn:ngsi-ld:PoI:5"
+  ]
+}

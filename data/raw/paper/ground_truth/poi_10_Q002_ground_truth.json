@@ -1,0 +1,17 @@
+{
+  "question": "Please, show me a list of the top 5 most relevant sites in Madrid",
+  "dataset_size": 10,
+  "answer_count": 10,
+  "answer_ids": [
+    "urn:ngsi-ld:PoI:170",
+    "urn:ngsi-ld:PoI:213",
+    "urn:ngsi-ld:PoI:23",
+    "urn:ngsi-ld:PoI:230",
+    "urn:ngsi-ld:PoI:240",
+    "urn:ngsi-ld:PoI:246",
+    "urn:ngsi-ld:PoI:258",
+    "urn:ngsi-ld:PoI:287",
+    "urn:ngsi-ld:PoI:381",
+    "urn:ngsi-ld:PoI:422"
+  ]
+}

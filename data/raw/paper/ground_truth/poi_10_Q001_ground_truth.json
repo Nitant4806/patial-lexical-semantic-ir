@@ -1,0 +1,17 @@
+{
+  "question": "Could you please recommend the most interesting landmarks or places in Madrid to me? -> check that the entities recommended are the only ones from the list",
+  "dataset_size": 10,
+  "answer_count": 10,
+  "answer_ids": [
+    "urn:ngsi-ld:PoI:170",
+    "urn:ngsi-ld:PoI:213",
+    "urn:ngsi-ld:PoI:23",
+    "urn:ngsi-ld:PoI:230",
+    "urn:ngsi-ld:PoI:240",
+    "urn:ngsi-ld:PoI:246",
+    "urn:ngsi-ld:PoI:258",
+    "urn:ngsi-ld:PoI:287",
+    "urn:ngsi-ld:PoI:381",
+    "urn:ngsi-ld:PoI:422"
+  ]
+}

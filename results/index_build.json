@@ -1,0 +1,59 @@
+{
+  "dense_backend": "sentence_transformers::sentence-transformers/all-MiniLM-L6-v2",
+  "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "radius_km": 10.0,
+  "query_location": {
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "default_radius_km": 3.0,
+    "paper_bbox": [
+      -3.776206970214844,
+      40.3655118698086,
+      -3.63149642944336,
+      40.46797608552582
+    ],
+    "note": "The released data has no per-query user location. The paper uses one fixed bounding box; we use its centre and a 10 km radius for the main runs so that the whole box is covered (max corner distance ~8.35 km)."
+  },
+  "full": {
+    "n_docs": 1088,
+    "bm25_build_ms": 34.743000054731965,
+    "dense_cache_hit": true,
+    "dense_build_s": 0.0,
+    "dense_dim": 384
+  },
+  "regions": {
+    "10": {
+      "n_pois": 10,
+      "n_eligible_at_radius": 10,
+      "bm25_build_ms": 0.48179994337260723,
+      "dense_cache_hit": true,
+      "dense_build_s": 0.0,
+      "dense_dim": 384
+    },
+    "100": {
+      "n_pois": 100,
+      "n_eligible_at_radius": 100,
+      "bm25_build_ms": 3.9492000360041857,
+      "dense_cache_hit": true,
+      "dense_build_s": 0.0,
+      "dense_dim": 384
+    },
+    "650": {
+      "n_pois": 650,
+      "n_eligible_at_radius": 650,
+      "bm25_build_ms": 24.24639998935163,
+      "dense_cache_hit": true,
+      "dense_build_s": 0.0,
+      "dense_dim": 384
+    },
+    "1088": {
+      "n_pois": 1088,
+      "n_eligible_at_radius": 1056,
+      "bm25_build_ms": 44.41050020977855,
+      "dense_cache_hit": true,
+      "dense_build_s": 0.0,
+      "dense_dim": 384
+    }
+  }
+}

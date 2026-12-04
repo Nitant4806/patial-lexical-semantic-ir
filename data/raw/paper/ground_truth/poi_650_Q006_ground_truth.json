@@ -1,0 +1,8 @@
+{
+  "question": "Do you know the Museo del Prado",
+  "dataset_size": 650,
+  "answer_count": 1,
+  "answer_ids": [
+    "urn:ngsi-ld:PoI:5"
+  ]
+}

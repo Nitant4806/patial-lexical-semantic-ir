@@ -1,0 +1,6 @@
+{
+  "question": "Could you please show me places with an occupancy of less than 50 people and a relevance of 1?",
+  "dataset_size": 10,
+  "answer_count": 0,
+  "answer_ids": []
+}

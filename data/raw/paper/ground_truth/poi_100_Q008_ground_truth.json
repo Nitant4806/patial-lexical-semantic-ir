@@ -1,0 +1,8 @@
+{
+  "question": "Please tell me if the Museo del Prado is currently crowded?",
+  "dataset_size": 100,
+  "answer_count": 1,
+  "answer_ids": [
+    "urn:ngsi-ld:PoI:5"
+  ]
+}

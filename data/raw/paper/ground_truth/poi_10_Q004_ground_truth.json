@@ -1,0 +1,15 @@
+{
+  "question": "Please, show me some landmarks that are free of charge",
+  "dataset_size": 10,
+  "answer_count": 8,
+  "answer_ids": [
+    "urn:ngsi-ld:PoI:213",
+    "urn:ngsi-ld:PoI:23",
+    "urn:ngsi-ld:PoI:230",
+    "urn:ngsi-ld:PoI:240",
+    "urn:ngsi-ld:PoI:246",
+    "urn:ngsi-ld:PoI:258",
+    "urn:ngsi-ld:PoI:287",
+    "urn:ngsi-ld:PoI:422"
+  ]
+}

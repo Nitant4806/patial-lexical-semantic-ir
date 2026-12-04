@@ -1,0 +1,468 @@
+{
+  "source": {
+    "paper_doi": "10.1145/3831675",
+    "zenodo_doi": "10.5281/zenodo.20889037",
+    "github": "https://github.com/dncampo/real-time-spatial-rag-for-smart-cities"
+  },
+  "query_location": {
+    "lat": 40.41674397766721,
+    "lon": -3.703851699829102,
+    "radius_km": 10.0,
+    "default_radius_km": 3.0,
+    "paper_bbox": [
+      -3.776206970214844,
+      40.3655118698086,
+      -3.63149642944336,
+      40.46797608552582
+    ],
+    "note": "The released data has no per-query user location. The paper uses one fixed bounding box; we use its centre and a 10 km radius for the main runs so that the whole box is covered (max corner distance ~8.35 km)."
+  },
+  "subsets": {
+    "10": {
+      "n_pois": 10,
+      "n_questions": 12,
+      "qrels_counts": {
+        "Q001": 10,
+        "Q002": 10,
+        "Q003": 1,
+        "Q004": 8,
+        "Q005": 0,
+        "Q006": 0,
+        "Q007": 0,
+        "Q008": 0,
+        "Q009": 0,
+        "Q010": 0,
+        "Q011": 10,
+        "Q012": 10
+      },
+      "validation": {
+        "Q001": {
+          "official_count": 10,
+          "derived_count": 10,
+          "exact_match": true,
+          "kind": "whole region"
+        },
+        "Q002": {
+          "official_count": 10,
+          "derived_count": 10,
+          "exact_match": true,
+          "kind": "all relevance-1 POIs"
+        },
+        "Q003": {
+          "official_count": 1,
+          "derived_count": 1,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q004": {
+          "official_count": 8,
+          "derived_count": 8,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q005": {
+          "official_count": 0,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q006": {
+          "official_count": 0,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q007": {
+          "official_count": 0,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q008": {
+          "official_count": 0,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q009": {
+          "official_count": 0,
+          "derived_count": 0,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q010": {
+          "official_count": 0,
+          "derived_count": 0,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q011": {
+          "official_count": 10,
+          "derived_count": 10,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q012": {
+          "official_count": 10,
+          "derived_count": 10,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        }
+      },
+      "coordinate_bounds": {
+        "lon_min": -3.730761,
+        "lon_max": -3.688204,
+        "lat_min": 40.402122,
+        "lat_max": 40.463316
+      }
+    },
+    "100": {
+      "n_pois": 100,
+      "n_questions": 12,
+      "qrels_counts": {
+        "Q001": 100,
+        "Q002": 30,
+        "Q003": 5,
+        "Q004": 90,
+        "Q005": 2,
+        "Q006": 1,
+        "Q007": 1,
+        "Q008": 1,
+        "Q009": 3,
+        "Q010": 65,
+        "Q011": 35,
+        "Q012": 97
+      },
+      "validation": {
+        "Q001": {
+          "official_count": 100,
+          "derived_count": 100,
+          "exact_match": true,
+          "kind": "whole region"
+        },
+        "Q002": {
+          "official_count": 30,
+          "derived_count": 30,
+          "exact_match": true,
+          "kind": "all relevance-1 POIs"
+        },
+        "Q003": {
+          "official_count": 5,
+          "derived_count": 5,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q004": {
+          "official_count": 90,
+          "derived_count": 90,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q005": {
+          "official_count": 2,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q006": {
+          "official_count": 1,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q007": {
+          "official_count": 1,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q008": {
+          "official_count": 1,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q009": {
+          "official_count": 3,
+          "derived_count": 3,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q010": {
+          "official_count": 65,
+          "derived_count": 65,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q011": {
+          "official_count": 35,
+          "derived_count": 35,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q012": {
+          "official_count": 97,
+          "derived_count": 97,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        }
+      },
+      "coordinate_bounds": {
+        "lon_min": -3.762783,
+        "lon_max": -3.682319,
+        "lat_min": 40.354918,
+        "lat_max": 40.480139
+      }
+    },
+    "650": {
+      "n_pois": 650,
+      "n_questions": 12,
+      "qrels_counts": {
+        "Q001": 650,
+        "Q002": 30,
+        "Q003": 7,
+        "Q004": 599,
+        "Q005": 7,
+        "Q006": 1,
+        "Q007": 1,
+        "Q008": 1,
+        "Q009": 3,
+        "Q010": 545,
+        "Q011": 105,
+        "Q012": 647
+      },
+      "validation": {
+        "Q001": {
+          "official_count": 650,
+          "derived_count": 650,
+          "exact_match": true,
+          "kind": "whole region"
+        },
+        "Q002": {
+          "official_count": 30,
+          "derived_count": 30,
+          "exact_match": true,
+          "kind": "all relevance-1 POIs"
+        },
+        "Q003": {
+          "official_count": 7,
+          "derived_count": 7,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q004": {
+          "official_count": 599,
+          "derived_count": 599,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q005": {
+          "official_count": 7,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q006": {
+          "official_count": 1,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q007": {
+          "official_count": 1,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q008": {
+          "official_count": 1,
+          "derived_count": null,
+          "exact_match": null,
+          "kind": "official hand labels only"
+        },
+        "Q009": {
+          "official_count": 3,
+          "derived_count": 3,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q010": {
+          "official_count": 545,
+          "derived_count": 545,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q011": {
+          "official_count": 105,
+          "derived_count": 105,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        },
+        "Q012": {
+          "official_count": 647,
+          "derived_count": 647,
+          "exact_match": true,
+          "missing": 0,
+          "extra": 0,
+          "kind": "attribute-recomputed"
+        }
+      },
+      "coordinate_bounds": {
+        "lon_min": -3.762783,
+        "lon_max": -3.647195,
+        "lat_min": 40.354918,
+        "lat_max": 40.480139
+      }
+    },
+    "1088": {
+      "n_pois": 1088,
+      "n_questions": 12,
+      "qrels_counts": {
+        "Q001": 1088,
+        "Q002": 34,
+        "Q003": 8,
+        "Q004": 1019,
+        "Q005": 7,
+        "Q006": 1,
+        "Q007": 1,
+        "Q008": 1,
+        "Q009": 3,
+        "Q010": 920,
+        "Q011": 168,
+        "Q012": 1085
+      },
+      "labels": "derived (Q005 official lower bound; Q006-Q008 official id)",
+      "coordinate_bounds": {
+        "lon_min": -4.145498,
+        "lon_max": -3.360682,
+        "lat_min": 40.296805,
+        "lat_max": 40.866672
+      }
+    }
+  },
+  "questions": [
+    {
+      "query_id": "Q001",
+      "text": "Could you please recommend the most interesting landmarks or places in Madrid to me?",
+      "dataset_required": "poi",
+      "category": "paraphrase_intent",
+      "category_label": "Paraphrase / open intent"
+    },
+    {
+      "query_id": "Q002",
+      "text": "Please, show me a list of the top 5 most relevant sites in Madrid",
+      "dataset_required": "poi",
+      "category": "category_keyword",
+      "category_label": "Category / keyword / attribute"
+    },
+    {
+      "query_id": "Q003",
+      "text": "Please, inform me of all the places I can visit in Madrid today that have a cost between 10€ and 20€",
+      "dataset_required": "poi",
+      "category": "category_keyword",
+      "category_label": "Category / keyword / attribute"
+    },
+    {
+      "query_id": "Q004",
+      "text": "Please, show me some landmarks that are free of charge",
+      "dataset_required": "poi",
+      "category": "category_keyword",
+      "category_label": "Category / keyword / attribute"
+    },
+    {
+      "query_id": "Q005",
+      "text": "Please, list some places that are related to sports",
+      "dataset_required": "poi",
+      "category": "category_keyword",
+      "category_label": "Category / keyword / attribute"
+    },
+    {
+      "query_id": "Q006",
+      "text": "Do you know the Museo del Prado",
+      "dataset_required": "poi",
+      "category": "named_entity",
+      "category_label": "Named-entity / exact-name"
+    },
+    {
+      "query_id": "Q007",
+      "text": "Could you please let me know if the Museo del Prado is free of charge to enter?",
+      "dataset_required": "poi",
+      "category": "named_entity",
+      "category_label": "Named-entity / exact-name"
+    },
+    {
+      "query_id": "Q008",
+      "text": "Please tell me if the Museo del Prado is currently crowded?",
+      "dataset_required": "poi",
+      "category": "named_entity",
+      "category_label": "Named-entity / exact-name"
+    },
+    {
+      "query_id": "Q009",
+      "text": "Could you please show me places with an occupancy of less than 50 people and a relevance of 1?",
+      "dataset_required": "poi",
+      "category": "category_keyword",
+      "category_label": "Category / keyword / attribute"
+    },
+    {
+      "query_id": "Q010",
+      "text": "Could you please show me places that have an occupancy of not less than 50 people and a relevance that is not 1?",
+      "dataset_required": "poi",
+      "category": "category_keyword",
+      "category_label": "Category / keyword / attribute"
+    },
+    {
+      "query_id": "Q011",
+      "text": "Could you please show me places with an occupancy of less than 50 people or a relevance of 1?",
+      "dataset_required": "poi",
+      "category": "category_keyword",
+      "category_label": "Category / keyword / attribute"
+    },
+    {
+      "query_id": "Q012",
+      "text": "Could you please show me places that are occupied by not fewer than 50 people or have a relevance not equal to 1?",
+      "dataset_required": "poi",
+      "category": "category_keyword",
+      "category_label": "Category / keyword / attribute"
+    }
+  ],
+  "category_counts": {
+    "paraphrase_intent": 1,
+    "category_keyword": 8,
+    "named_entity": 3
+  }
+}

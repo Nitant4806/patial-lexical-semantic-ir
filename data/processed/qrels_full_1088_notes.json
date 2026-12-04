@@ -1,0 +1,9 @@
+{
+  "Q001": "all 1088 POIs",
+  "Q002": "all POIs with relevance == 1",
+  "Q003": "first price number in [10,20] (rule reproduces official 650 labels)",
+  "Q004": "first price number == 0 (rule reproduces official 650 labels)",
+  "Q005": "official 7 curated sports ids from 650; lower bound for 1088",
+  "Q006-Q008": "official Museo del Prado id urn:ngsi-ld:PoI:5",
+  "Q009-Q012": "attribute rules reproduced exactly on official 650 labels"
+}

@@ -1,0 +1,10 @@
+{
+  "question": "Could you please show me places with an occupancy of less than 50 people and a relevance of 1?",
+  "dataset_size": 100,
+  "answer_count": 3,
+  "answer_ids": [
+    "urn:ngsi-ld:PoI:43",
+    "urn:ngsi-ld:PoI:553",
+    "urn:ngsi-ld:PoI:768"
+  ]
+}
